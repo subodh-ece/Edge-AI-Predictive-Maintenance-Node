@@ -40,6 +40,8 @@ To train and validate the Edge AI model, a physical test rig was constructed:
 6.  Observe the real-time terminal output classifying the physical motor state.
 
 ## Demonstration
+<img width="2218" height="1518" alt="image" src="https://github.com/user-attachments/assets/326c5d7f-52f0-4cb6-ba2d-fbfb58286453" />
+
 <img width="1600" height="874" alt="project photo 1" src="https://github.com/user-attachments/assets/5465c084-32a0-4f29-adcf-d043135b02b4" />
 <img width="400" height="225" alt="proejct video 1" src="https://github.com/user-attachments/assets/243542b5-6c1b-474a-9e26-2f0260fc24d8" />
 
